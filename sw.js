@@ -1,7 +1,7 @@
 /* Service worker du calepin : tout est mis en cache, l'app fonctionne hors connexion. */
-const VERSION = 'a2f2687abcd9'
+const VERSION = '716908bfff26'
 const CACHE = `calepin-${VERSION}`
-const FICHIERS = ["./","assets/index-BIAYkQsr.css","assets/index-DaF-aHN-.js","icones/apple-touch-icon.png","icones/icone-192.png","icones/icone-512.png","icones/icone-maskable-512.png","manifest.webmanifest","robots.txt"]
+const FICHIERS = ["./","assets/index-DyOIEZr7.css","assets/index-iK0KoojA.js","icones/apple-touch-icon.png","icones/icone-192.png","icones/icone-512.png","icones/icone-maskable-512.png","manifest.webmanifest","robots.txt"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)))
